@@ -29,7 +29,7 @@ const contactMethods = [
     title: "Follow us on LinkedIn",
     description: "The latest news and insights from our team.",
     detail: "Visit LinkedIn",
-    href: "https://www.linkedin.com/company/tally-group",
+    href: "https://www.linkedin.com/company/tally-group-us/",
     external: true,
   },
 ];
