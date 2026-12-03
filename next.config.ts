@@ -10,6 +10,7 @@ const usPageRedirects = [
   "/overview",
   "/services",
   "/insights/case-studies",
+  "/insights/case-studies/modernizing-operations-customer-experience",
   "/insights/case-studies/voltedge-retail",
   "/insights/resources",
   "/news/events",

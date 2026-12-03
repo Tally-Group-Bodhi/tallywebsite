@@ -80,6 +80,10 @@ function buildUSColumns(href: (path: string) => string): FooterColumn[] {
       ],
     },
     {
+      title: "Insights",
+      links: [{ label: "Case Studies", href: href("/insights/case-studies") }],
+    },
+    {
       title: "Company",
       links: [
         { label: "About", href: href("/about") },

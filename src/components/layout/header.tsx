@@ -225,6 +225,13 @@ function buildUSNavLinks(href: (path: string) => string): NavLink[] {
       ],
     },
     {
+      label: "Insights",
+      hasMenu: true,
+      children: [
+        { href: href("/insights/case-studies"), label: "Case Studies" },
+      ],
+    },
+    {
       label: "News",
       hasMenu: true,
       children: [
