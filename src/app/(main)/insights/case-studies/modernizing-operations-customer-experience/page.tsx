@@ -189,14 +189,14 @@ export default function ModernizingOperationsCaseStudyPage() {
               >
                 format_quote
               </span>
-              <blockquote className="mt-[8px] m-0 text-[18px] lg:text-[20px] font-medium not-italic leading-[1.55] text-navy">
+              <blockquote className="mt-[8px] m-0 text-[18px] lg:text-[20px] font-normal not-italic leading-[1.55] text-navy">
                 Traditional CRMs were built for a different era –{" "}
-                <strong className="font-semibold">
+                <strong className="font-bold">
                   manual, screen-driven, and not built to scale
                 </strong>{" "}
                 with the complexity our customers face today. Now live on
                 Tally+, we’re moving toward a{" "}
-                <strong className="font-semibold">
+                <strong className="font-bold">
                   genuinely AI-native way of running our contact center
                 </strong>
                 .
