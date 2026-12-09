@@ -136,47 +136,24 @@ export default function ModernizingOperationsCaseStudyPage() {
 
       <article className="bg-bg2 pt-[40px] pb-[80px] lg:pt-[48px] lg:pb-[96px]">
         <div className="max-w-[820px] mx-auto px-8">
-          <aside
-            aria-label="Customer testimonial"
-            className="bg-white rounded-2xl p-[28px] lg:p-[32px] border border-stroke1"
-          >
-            <span
-              className="material-symbols-outlined text-[32px] text-turquoise"
-              aria-hidden
-            >
-              format_quote
-            </span>
-            <blockquote className="mt-[8px] m-0 text-[18px] lg:text-[20px] font-medium italic leading-[1.55] text-navy">
-              Traditional CRMs were built for a different era – manual,
-              screen-driven, and not built to scale with the complexity our
-              customers face today. Now live on Tally+, we’re moving toward a
-              genuinely AI-native way of running our contact center.
-            </blockquote>
-            <p className="mt-[20px] text-[13.5px] leading-[1.5] text-fg2 m-0">
-              <strong className="font-semibold text-fg1">
-                CEO, Energy Retailer
-              </strong>
-            </p>
-          </aside>
-
-          <div className="mt-[48px]">
+          <div>
             <ArticleHeading id="challenge">The challenge</ArticleHeading>
             <div className="flex flex-col gap-[16px]">
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 This electricity and gas retailer serves more than 120,000
                 customer accounts supported by a centralized customer service
                 team. The company has built its reputation as a challenger
                 retailer, offering competitive products and a customer-focused
                 approach to service.
               </p>
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 As customer expectations evolved and the utility sector became
                 increasingly digital, the retailer needed a modern platform that
                 could support future growth, modernize billing and customer
                 management, improve digital self-service and enable greater
                 automation across customer operations.
               </p>
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 The objective was broader than technology replacement. The
                 retailer wanted to transform how customer operations were
                 delivered, reduce cost-to-serve while maintaining service
@@ -188,22 +165,51 @@ export default function ModernizingOperationsCaseStudyPage() {
 
             <ArticleHeading id="why-tally">Why Tally</ArticleHeading>
             <div className="flex flex-col gap-[16px]">
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 The retailer selected Tally+ as the foundation for its next
                 phase of growth and transformation. The partnership brings
                 together billing, digital self-service, sales and acquisition
                 capabilities, managed services and Tally’s Adora AI multi-agent
                 platform within a single cloud-native ecosystem.
               </p>
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 This combination was designed to support operational efficiency
                 and customer experience improvement while creating a pathway
                 towards AI-native customer operations.
               </p>
             </div>
 
+            <aside
+              aria-label="Customer testimonial"
+              className="mt-[48px] bg-white rounded-2xl p-[28px] lg:p-[32px] border border-stroke1"
+            >
+              <span
+                className="material-symbols-outlined text-[32px] text-turquoise"
+                aria-hidden
+              >
+                format_quote
+              </span>
+              <blockquote className="mt-[8px] m-0 text-[18px] lg:text-[20px] font-medium not-italic leading-[1.55] text-navy">
+                Traditional CRMs were built for a different era –{" "}
+                <strong className="font-semibold">
+                  manual, screen-driven, and not built to scale
+                </strong>{" "}
+                with the complexity our customers face today. Now live on
+                Tally+, we’re moving toward a{" "}
+                <strong className="font-semibold">
+                  genuinely AI-native way of running our contact center
+                </strong>
+                .
+              </blockquote>
+              <p className="mt-[20px] text-[13.5px] leading-[1.5] text-fg2 m-0">
+                <strong className="font-semibold text-fg1">
+                  CEO, Energy Retailer
+                </strong>
+              </p>
+            </aside>
+
             <ArticleHeading id="solution">The solution</ArticleHeading>
-            <p className="text-[16px] leading-[1.75] text-fg1 m-0 mb-[20px]">
+            <p className="text-[16px] leading-[1.75] text-fg2 m-0 mb-[20px]">
               Tally worked with the retailer to deliver a modern retail platform
               spanning billing, digital customer engagement, sales and
               acquisition, managed services and future AI-enabled customer
@@ -229,14 +235,14 @@ export default function ModernizingOperationsCaseStudyPage() {
               Delivering a successful transformation
             </ArticleHeading>
             <div className="flex flex-col gap-[16px]">
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 The go-live marked the culmination of a multi-year partnership
                 between the retailer and Tally. Throughout the program, both
                 organizations worked closely to manage platform migration,
                 customer onboarding and operational readiness while maintaining
                 service continuity for customers.
               </p>
-              <p className="text-[16px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[16px] leading-[1.75] text-fg2 m-0">
                 The successful production launch established a modern platform
                 for future growth while minimizing disruption for customers and
                 employees.
@@ -250,7 +256,7 @@ export default function ModernizingOperationsCaseStudyPage() {
                   key={outcome.title}
                   className="pl-[22px] relative before:content-[''] before:absolute before:left-0 before:top-[0.55em] before:w-[8px] before:h-[8px] before:rounded-full before:bg-turquoise"
                 >
-                  <p className="text-[16px] leading-[1.7] text-fg1 m-0">
+                  <p className="text-[16px] leading-[1.7] text-fg2 m-0">
                     <strong className="font-semibold text-navy">
                       {outcome.title}
                     </strong>

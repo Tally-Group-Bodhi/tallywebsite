@@ -63,26 +63,26 @@ export default function USMichaelHarrisonAppointmentPage() {
           </figure>
 
           <div className="space-y-[18px]">
-            <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+            <p className="text-[17px] leading-[1.75] text-fg2 m-0">
               <strong>Houston, TX, October 5, 2026</strong> — Tally Group, a
               provider of energy retail software solutions, announces the
               appointment of Michael Harrison as Director of Business
               Development, North America.
             </p>
-            <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+            <p className="text-[17px] leading-[1.75] text-fg2 m-0">
               Harrison will lead business development initiatives across North
               America, working closely with energy retailers, partners, and
               industry stakeholders to expand adoption of the Tally Group
               software platform.
             </p>
-            <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+            <p className="text-[17px] leading-[1.75] text-fg2 m-0">
               Harrison brings more than 15 years of experience in sales
               leadership and business development within the retail energy and
               energy software sectors.
             </p>
 
             <blockquote className="m-0 mt-[12px] p-[28px] lg:p-[32px] rounded-2xl bg-white flex flex-col gap-[14px]">
-              <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[17px] leading-[1.75] text-fg2 m-0">
                 &ldquo;Michael brings a nice diversification of skills to this
                 critical leadership position. We were looking for more than a
                 salesperson and Michael has proven to be able to achieve success
@@ -92,7 +92,7 @@ export default function USMichaelHarrisonAppointmentPage() {
             </blockquote>
 
             <blockquote className="m-0 mt-[12px] p-[28px] lg:p-[32px] rounded-2xl bg-white flex flex-col gap-[14px]">
-              <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+              <p className="text-[17px] leading-[1.75] text-fg2 m-0">
                 &ldquo;I&apos;m excited to join Tally Group at such an important
                 time in the company&apos;s growth journey,&rdquo; said Harrison.
                 &ldquo;I look forward to working with customers and partners
@@ -104,7 +104,7 @@ export default function USMichaelHarrisonAppointmentPage() {
             <h2 className="text-[22px] lg:text-[28px] font-light leading-[1.15] tracking-[-0.02em] text-navy m-0 mt-[40px] mb-[4px]">
               About Tally Group
             </h2>
-            <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+            <p className="text-[17px] leading-[1.75] text-fg2 m-0">
               Tally Group is a cloud-native SaaS provider serving over 55
               clients worldwide. The company offers an AI-enabled operating
               platform for energy retailers that automates transaction
@@ -116,7 +116,7 @@ export default function USMichaelHarrisonAppointmentPage() {
             <h2 className="text-[22px] lg:text-[28px] font-light leading-[1.15] tracking-[-0.02em] text-navy m-0 mt-[40px] mb-[4px]">
               Tally Group Media Contact
             </h2>
-            <p className="text-[17px] leading-[1.75] text-fg1 m-0">
+            <p className="text-[17px] leading-[1.75] text-fg2 m-0">
               <a
                 href="mailto:contact_us@tally-group.com"
                 className="text-navy underline hover:text-turquoise transition-colors"
