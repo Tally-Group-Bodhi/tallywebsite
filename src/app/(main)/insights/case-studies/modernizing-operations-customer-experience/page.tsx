@@ -17,7 +17,7 @@ const outcomes = [
   },
   {
     title: "Modern operating platform",
-    body: "Billing, customer management and service delivery now sit on a foundation designed for future growth.",
+    body: "Billing, customer management and service delivery now sit on a secure foundation designed for future growth.",
   },
   {
     title: "Digital self-service",
@@ -135,8 +135,8 @@ export default function ModernizingOperationsCaseStudyPage() {
       </div>
 
       <article className="bg-bg2 pt-[40px] pb-[80px] lg:pt-[48px] lg:pb-[96px]">
-        <div className="max-w-[820px] mx-auto px-8">
-          <div>
+        <div className="max-w-[1240px] mx-auto px-8">
+          <div className="max-w-[966px]">
             <ArticleHeading id="challenge">The challenge</ArticleHeading>
             <div className="flex flex-col gap-[16px]">
               <p className="text-[16px] leading-[1.75] text-fg2 m-0">
@@ -266,27 +266,27 @@ export default function ModernizingOperationsCaseStudyPage() {
                 </li>
               ))}
             </ul>
-          </div>
 
-          <div className="mt-[64px] pt-[40px] border-t border-stroke1 flex flex-wrap items-center justify-between gap-[16px]">
-            <MarketingLink
-              href="/insights/case-studies"
-              className="inline-flex items-center gap-[6px] text-[14px] font-semibold text-navy hover:text-turquoise transition-colors"
-            >
-              <span
-                className="material-symbols-outlined text-[18px]"
-                aria-hidden
+            <div className="mt-[64px] pt-[40px] border-t border-stroke1 flex flex-wrap items-center justify-between gap-[16px]">
+              <MarketingLink
+                href="/insights/case-studies"
+                className="inline-flex items-center gap-[6px] text-[14px] font-semibold text-navy hover:text-turquoise transition-colors"
               >
-                arrow_back
-              </span>
-              Back to all case studies
-            </MarketingLink>
-            <MarketingLink
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-[11px] rounded-lg text-sm font-semibold bg-navy text-white border border-navy hover:bg-navy-dark hover:border-navy-dark transition-all shadow-sm"
-            >
-              Book a demo
-            </MarketingLink>
+                <span
+                  className="material-symbols-outlined text-[18px]"
+                  aria-hidden
+                >
+                  arrow_back
+                </span>
+                Back to all case studies
+              </MarketingLink>
+              <MarketingLink
+                href="/contact"
+                className="inline-flex items-center gap-2 px-5 py-[11px] rounded-lg text-sm font-semibold bg-navy text-white border border-navy hover:bg-navy-dark hover:border-navy-dark transition-all shadow-sm"
+              >
+                Book a demo
+              </MarketingLink>
+            </div>
           </div>
         </div>
       </article>

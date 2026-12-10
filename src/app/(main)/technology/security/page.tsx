@@ -67,7 +67,7 @@ const certCards = [
         >
           Tally+ topology
         </MarketingLink>{" "}
-        sits alongside operational intelligence—reflecting defence-in-depth across channels,
+        sits alongside operational intelligence—reflecting defense-in-depth across channels,
         integrations, and batch operations.
       </>
     ),
@@ -124,7 +124,7 @@ export default function USSecurityPage() {
           <p className="m-0">
             U.S. and global procurement teams typically request named certifications (for
             example ISO/IEC 27001), independent audit reports, and renewal cadence.{" "}
-            <strong>Official artefacts are supplied under NDA</strong> with scope statements
+            <strong>Official artifacts are supplied under NDA</strong> with scope statements
             matched to the services you consume.
           </p>
         }
