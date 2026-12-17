@@ -1,5 +1,6 @@
 "use client";
 
+import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { MarketingLink } from "@/components/marketing/marketing-link";
 
@@ -13,6 +14,19 @@ export type CaseStudyCard = {
   href: string;
 };
 
+type SectorFilter = "all" | "electricity" | "gas";
+
+const FILTERS: { id: SectorFilter; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "electricity", label: "Electricity" },
+  { id: "gas", label: "Gas" },
+];
+
+const FILTER_SECTOR: Record<Exclude<SectorFilter, "all">, string> = {
+  electricity: "Electricity",
+  gas: "Gas",
+};
+
 const fadeUp = {
   hidden: { opacity: 0, y: 16 },
   visible: (i: number) => ({
@@ -23,6 +37,14 @@ const fadeUp = {
 };
 
 export function CaseStudiesList({ studies }: { studies: CaseStudyCard[] }) {
+  const [filter, setFilter] = useState<SectorFilter>("all");
+
+  const visibleStudies = useMemo(() => {
+    if (filter === "all") return studies;
+    const sector = FILTER_SECTOR[filter];
+    return studies.filter((study) => study.sectors.includes(sector));
+  }, [studies, filter]);
+
   return (
     <section
       className="pt-[48px] pb-[80px] lg:pt-[56px] lg:pb-[96px]"
@@ -33,34 +55,69 @@ export function CaseStudiesList({ studies }: { studies: CaseStudyCard[] }) {
           Case studies
         </h2>
 
-        {studies.length === 0 ? (
-          <div
-            role="status"
-            className="border border-dashed border-stroke1 rounded-2xl bg-bg2 px-[24px] py-[48px] text-center"
-          >
-            <p className="text-base text-navy font-semibold m-0">
-              No case studies to share right now
-            </p>
-            <p className="text-sm text-fg2 mt-[8px] m-0">
-              We&apos;ll post customer stories here as they become available.
-            </p>
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[24px]">
-            {studies.map((study, i) => (
-              <motion.div
-                key={study.slug}
-                custom={i}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-60px" }}
-                variants={fadeUp}
+        <div
+          role="tablist"
+          aria-label="Filter case studies"
+          className="flex flex-wrap gap-[8px] mb-[28px] lg:mb-[36px]"
+        >
+          {FILTERS.map((option) => {
+            const isActive = filter === option.id;
+            return (
+              <button
+                key={option.id}
+                type="button"
+                role="tab"
+                id={`case-studies-tab-${option.id}`}
+                aria-selected={isActive}
+                aria-controls="case-studies-panel"
+                tabIndex={isActive ? 0 : -1}
+                onClick={() => setFilter(option.id)}
+                className={`inline-flex items-center px-[14px] py-[8px] rounded-full text-[13px] font-medium leading-none border transition-all cursor-pointer ${
+                  isActive
+                    ? "bg-navy text-white border-navy shadow-[0_2px_8px_rgba(44,54,93,0.18)]"
+                    : "bg-white text-fg2 border-stroke1 hover:border-navy/40 hover:text-navy"
+                }`}
               >
-                <CaseStudyCardItem study={study} />
-              </motion.div>
-            ))}
-          </div>
-        )}
+                {option.label}
+              </button>
+            );
+          })}
+        </div>
+
+        <div
+          id="case-studies-panel"
+          role="tabpanel"
+          aria-labelledby={`case-studies-tab-${filter}`}
+        >
+          {visibleStudies.length === 0 ? (
+            <div
+              role="status"
+              className="border border-dashed border-stroke1 rounded-2xl bg-bg2 px-[24px] py-[48px] text-center"
+            >
+              <p className="text-base text-navy font-semibold m-0">
+                No case studies match this filter
+              </p>
+              <p className="text-sm text-fg2 mt-[8px] m-0">
+                Try another sector, or select All to see every story.
+              </p>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[24px]">
+              {visibleStudies.map((study, i) => (
+                <motion.div
+                  key={study.slug}
+                  custom={i}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true, margin: "-60px" }}
+                  variants={fadeUp}
+                >
+                  <CaseStudyCardItem study={study} />
+                </motion.div>
+              ))}
+            </div>
+          )}
+        </div>
       </div>
     </section>
   );

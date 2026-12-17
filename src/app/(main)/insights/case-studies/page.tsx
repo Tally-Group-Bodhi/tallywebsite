@@ -26,6 +26,20 @@ const caseStudies: CaseStudyCard[] = [
     attribution: "CEO, Energy Retailer",
     href: "/insights/case-studies/modernizing-operations-customer-experience",
   },
+  {
+    slug: "modernizing-customer-digital-experience",
+    title: "Modernizing Customer Digital Experience",
+    sectors: ["Retail Energy", "Electricity"],
+    results: [
+      "Established a clear roadmap for modernizing digital customer experience",
+      "Designed enhanced web and mobile self-service capabilities",
+      "Developed a structured migration plan for approximately 66,800 existing portal users",
+    ],
+    quote:
+      "Modernizing our digital experience while keeping day-to-day operations reliable requires a partner that understands both our technology and our business. Tally brings that understanding.",
+    attribution: "Head of Information Technology, Electricity Retailer",
+    href: "/insights/case-studies/modernizing-customer-digital-experience",
+  },
 ];
 
 export default function USCaseStudiesPage() {
