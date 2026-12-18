@@ -13,20 +13,6 @@ export const metadata: Metadata = {
 
 const caseStudies: CaseStudyCard[] = [
   {
-    slug: "modernizing-operations-customer-experience",
-    title: "Modernizing Operations & Customer Experience with Tally+",
-    sectors: ["Retail Energy", "Electricity", "Gas"],
-    results: [
-      "Completed migration to Tally+ while maintaining customer continuity",
-      "Improved customer experience through enhanced digital self-service",
-      "Increased automation and created a pathway to lower cost-to-serve",
-    ],
-    quote:
-      "Traditional CRMs were built for a different era – manual, screen-driven, and not built to scale with the complexity our customers face today. Now live on Tally+, we’re moving toward a genuinely AI-native way of running our contact center.",
-    attribution: "CEO, Energy Retailer",
-    href: "/insights/case-studies/modernizing-operations-customer-experience",
-  },
-  {
     slug: "modernizing-customer-digital-experience",
     title: "Modernizing Customer Digital Experience",
     sectors: ["Retail Energy", "Electricity"],
@@ -39,6 +25,20 @@ const caseStudies: CaseStudyCard[] = [
       "Modernizing our digital experience while keeping day-to-day operations reliable requires a partner that understands both our technology and our business. Tally brings that understanding.",
     attribution: "Head of Information Technology, Electricity Retailer",
     href: "/insights/case-studies/modernizing-customer-digital-experience",
+  },
+  {
+    slug: "modernizing-operations-customer-experience",
+    title: "Modernizing Operations & Customer Experience with Tally+",
+    sectors: ["Retail Energy", "Electricity", "Gas"],
+    results: [
+      "Completed migration to Tally+ while maintaining customer continuity",
+      "Improved customer experience through enhanced digital self-service",
+      "Increased automation and created a pathway to lower cost-to-serve",
+    ],
+    quote:
+      "Traditional CRMs were built for a different era – manual, screen-driven, and not built to scale with the complexity our customers face today. Now live on Tally+, we’re moving toward a genuinely AI-native way of running our contact center.",
+    attribution: "CEO, Energy Retailer",
+    href: "/insights/case-studies/modernizing-operations-customer-experience",
   },
 ];
 
